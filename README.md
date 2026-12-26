@@ -13,7 +13,8 @@
 Преподаватель (`Lecturer`) — научный сотрудник, ведущий курсы (`Course`).
 
 ## Диаграмма классов
-<img width="1862" height="1335" alt="Class Diagram1" src="https://github.com/user-attachments/assets/40e00dab-a776-4614-8125-565400667d78" />
+<img width="1862" height="1335" alt="Class Diagram1" src="https://github.com/user-attachments/assets/29a726bd-1c00-4682-9e86-ac1a60dd8692" />
+
 
 Классы: `University`, `Faculty`, `Institute`, `Employee`, `ResearchAssociate`, `AdministrativeEmployee`, `Lecturer`, `Project`, `Course`, `Participation`.  
 Отношения: композиция (University–Faculty, Faculty–Institute), ассоциации (Institute–ResearchAssociate, ResearchAssociate–Project через `Participation`, Lecturer–Course), обобщения (Employee ← ResearchAssociate / AdministrativeEmployee, ResearchAssociate ← Lecturer).
@@ -30,15 +31,18 @@
 - Прямой: `Generate Java Code` из диаграммы → скелет в `generated_from_diagram/UniversitySystem.java`.
 
 ## Диаграмма прецедентов
-<img width="880" height="474" alt="Usecase_diagram" src="https://github.com/user-attachments/assets/2dec62bb-4673-4414-bd4a-7af4eabfbe29" />
+<img width="880" height="474" alt="Usecase_diagram" src="https://github.com/user-attachments/assets/2efa4c6c-4a97-4419-9d2f-cdc4d362298f" />
+
 
 ## Диаграмма последовательностей
-<img width="651" height="246" alt="sequence_diagram" src="https://github.com/user-attachments/assets/7df391a1-4ca1-4140-8844-9572501d8e0e" />
+<img width="651" height="246" alt="sequence_diagram" src="https://github.com/user-attachments/assets/98b90ad9-966f-44d1-aa8d-3b2ccf581740" />
+
 
 Сценарий `Teach Course`: `Lecturer` → `:Lecturer` (`addCourse`), `:Lecturer` → `:Course` (`new Course`, `getHours`), возврат `4.0`.
 
 ## Диаграмма состояний
-<img width="758" height="54" alt="state_diagram" src="https://github.com/user-attachments/assets/6b47877e-e90a-4799-b59f-2e75389d29e8" />
+<img width="758" height="54" alt="state_diagram" src="https://github.com/user-attachments/assets/c6923551-48a6-4f9d-b090-84e16779ada1" />
+
 
 
 
